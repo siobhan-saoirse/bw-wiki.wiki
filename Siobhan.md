@@ -6,9 +6,9 @@ Siobhan is a programmer, an artist, I think? And the creator of BonziWORLD Reviv
 
 ### Personal Life
 
-Siobhan is bisexual. She is currently in a relationship with another woman from Estonia, who is 1 year younger than her. She had a severe problem with hypersexuality that resulted in the very infamous 'Inflation Fan/FAGOTS' alter ego, and the most recent one, where Siobhan formerly lost all control of her hypersexuality and posted sensitive media in front of everyone she saw.
+Siobhan is bisexual. She is currently in a relationship with another woman from Estonia, who is 1 year younger than her. She had a severe problem with hypersexuality that resulted in the very infamous 'Inflation Fan/FAGOTS' alter ego, and the most recent one, where Siobhan formerly lost all control of her hypersexuality and posted sensitive media in front of everyone she saw. Siobhan is currently healing from problems she got in her childhood, such as her hypersexuality, the urge to bully, and short temper. 
 
 ## But what about her new projects?
 
-Siobhan is currently healing from problems she got in her childhood, such as her hypersexuality, the urge to bully, and short temper. She is also currently working on an actual spiritual sequel to BonziWORLD Revived, which will be released to the public fully when the cybercriminal group 'Warsaw' leaves her alone, which is highly unlikely. 
+Siobhan is currently working on an actual spiritual sequel to BonziWORLD Revived, which will be released to the public fully when the cybercriminal group 'Warsaw' leaves her alone, which is highly unlikely. 
 
