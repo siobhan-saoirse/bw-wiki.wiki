@@ -1,4 +1,4 @@
-BonziWORLD Revived was a fanmade sequel to BonziWORLD created by Siobhan in October 2019 after the crash in bonzi.dega.io. It featured new commands, colors, more customization options, and more. It is currently shutdown due to an successful social engineering attempt by the cybercriminal group Warsaw, named after the capital city of Poland, to manipulate Siobhan's mother into getting Siobhan to shut everything down and delete everything about it.
+BonziWORLD Revived was a fanmade sequel to BonziWORLD created by Siobhan in October 2019 after the crash in bonzi.dega.io. It featured new commands, colors, more customization options, and more. It is currently shutdown due to an successful social engineering attempt by the cybercriminal group Warsaw, named after the capital city of Poland, to manipulate Siobhan's mother into getting Siobhan to shut everything down and delete everything about it. Information containing it's sequels will be split into a separate page.
 
 ## Important Info
 
