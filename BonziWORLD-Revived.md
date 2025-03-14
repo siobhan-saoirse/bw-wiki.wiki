@@ -12,7 +12,7 @@ BonziWORLD Revived had a long runtime. It lasted from 2019 until Late December 2
 
 ## Colors
 
-There are simply too many colors in BWR and it's sequels. The ones that will be listed are the most notable ones.
+There are simply too many colors in BWR and it's sequels. The ones that will be listed are the least controversial and most notable ones.
 
 * red
 * brown
