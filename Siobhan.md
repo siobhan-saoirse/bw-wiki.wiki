@@ -1,4 +1,4 @@
-Siobhan (formerly known as Seamus) is a female former BonziWORLD user notable for her BonziWORLD server. She is one of the very few mature users that left the community entirely in 2024 due to harassment from a large mob of fascists.
+Siobhan (formerly known as Seamus) is a female 19-year-old former BonziWORLD user notable for her BonziWORLD server. She is one of the very few mature users that left the community entirely in 2024 due to harassment from a large mob of fascists.
 
 ## Info
 
@@ -10,6 +10,8 @@ Siobhan is bisexual. She is currently in a relationship with another woman from 
 
 Siobhan was groomed by what would soon become Warsaw to nearly become one of them and believe in their political side, but she would soon realize that it 
 is a bad thing and that she shouldn't be this degenerate and rude to others.
+
+Since August 9th, 2025, Siobhan is married to an Estonian girl named kern3l, who is 18 years old.
 
 ## But what about her new projects?
 
