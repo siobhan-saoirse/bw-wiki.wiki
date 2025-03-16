@@ -1,0 +1,1 @@
+ItzChris is a European professional troll from Poland that manages the malicious version of BonziWORLD, a staff member of neo-fascist cybercriminal group named after the capital of Poland, and former administrator of BonziWORLD Revived. He currently spreads hurtful misinformation, and lies about innocent people, including Siobhan and her friends.
