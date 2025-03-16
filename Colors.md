@@ -8,6 +8,7 @@ Colors are an unique feature of BonziWORLD. They allow users to pick any color t
 * purple
 * black
 * pink
+* pope
 
 ## How to add colors
 If you're running a server and you have no idea how to add colors, here is how:
