@@ -11,4 +11,4 @@ Siobhan is bisexual. She is currently in a relationship that started on the day 
 Siobhan was groomed by what would soon become Warsaw to nearly become one of them and believe in their political side, but she would soon realize that it 
 is a bad thing and that she shouldn't be this degenerate and rude to others.
 
-Since August 9th, 2025, Siobhan is married to an Estonian girl named kern3l, who is 18 years old.
+Since August 9th, 2024, Siobhan is married to an Estonian girl named kern3l, who is 18 years old.
