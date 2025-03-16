@@ -23,7 +23,7 @@ The first major update in forever? Holy fishpaste!
 * Added the color 'pink'
 * Added /owo - dear god
 * Removed multi-canvas rendering due to major performance issues.
-* bonziworld_server version changed to `2.0.2`
+* bonziworld_server version changed from `2.0.0` to `2.0.1` and `2.0.2`
 * Implemented the kicking system. Due to a programming mistake by the original author, the kick reason is not shown.
 
 ## 1.6.0
