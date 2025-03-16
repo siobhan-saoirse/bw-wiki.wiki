@@ -1,0 +1,12 @@
+BonziWORLD Revived+ (formerly known as BonziWORLD 1.6.0 Revisited, and BonziWORLD BonziKill Edition) was an official fanmade sequel to BonziWORLD Revived, created by Siobhan in 2022. It was shut down in December 2023 as part of an successful social engineering attempt that was done by the cybercriminal group Warsaw.
+
+## History
+
+Originally being a revival of the [original](https://github.com/siobhan-saoirse/bw-wiki/wiki/BonziWORLD), It featured many unique features, some of which I don't even remember anymore. It suffered from the competition of classic.bonzi.world, a now defunct revival of BonziWORLD, until later on that year, where Siobhan implemented bots that advised users the other server may be vulnerable to potentially threatening security risks. BonziWORLD Revived+ was the only server of BonziWORLD after bonzi.world shutdown all of it's servers, until the 'official' 2022 version of BonziWORLD came in.
+
+## Development Struggles, Social engineering and misinformation
+BonziWORLD Revived+ suffered through major problems, such as social engineering, general development struggles, fake hijacks, and most severely, misinformation created by the cybercriminal group 'Warsaw'. BonziWORLD Revived+'s original domain, 'bonziworldrevived.tk' turned into a permanent redirect to Warsaw's malicious website in November of 2023. Siobhan would retaliate by sending the domain's owner, Freenom, an actual report e-mail to all of Warsaw's domains in order to take it down for producing misinformation, lies, hate and more hideous stuff. Warsaw would also immediately retaliate with false reports suggesting that server 'contains' child sexual abuse material.
+
+BonziWORLD.co, an attempt of reviving BonziWORLD.com would be created by Siobhan using Amazon Web Services in 2023, to try and bring back the original with additional quality of life features.
+
+The final nail in the coffin for BonziWORLD Revived+ would be where Siobhan's mother were socially engineered to request Siobhan to shut everything down, including deleting all of it's files and even the domain itself. This marked the end of Siobhan's BonziWORLD servers entirely as no other server was made after this. BonziCHAT was created, but it would be the last attempt of Siobhan creating a BonziWORLD server due to constant harassment and misinformation. It was shutdown in May 2024 and was changed into a redirect of a google search that mentions two Touhou Project characters kissing.
