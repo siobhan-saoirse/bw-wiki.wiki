@@ -1,1 +1,4 @@
-ItzChris is a European professional troll from Poland that manages the malicious version of BonziWORLD, a staff member of neo-fascist cybercriminal group named after the capital of Poland, and former administrator of BonziWORLD Revived. He currently spreads hurtful misinformation, and lies about innocent people, including Siobhan and her friends.
+ItzChris (now known as ziggymoncher) is a neo-fascist European professional troll, and a cybercriminal from Poland that manages the malicious version of BonziWORLD, a staff member of neo-fascist cybercriminal group named after the capital of Poland, and former administrator of BonziWORLD Revived. He currently spreads hurtful misinformation, and lies about innocent people, including Siobhan and her friends.
+
+# Info
+ItzChris is a professional troll that has a long-term hateful obsession with Siobhan and her friends. He is the one who first created misinformation about Siobhan due to an incident involving toxic users and Siobhan's first Minecraft mod. 
