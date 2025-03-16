@@ -12,8 +12,3 @@ Siobhan was groomed by what would soon become Warsaw to nearly become one of the
 is a bad thing and that she shouldn't be this degenerate and rude to others.
 
 Since August 9th, 2025, Siobhan is married to an Estonian girl named kern3l, who is 18 years old.
-
-## But what about her new projects?
-
-Siobhan is currently working on an actual spiritual sequel to BonziWORLD Revived, which will be released to the public fully when the cybercriminal group 'Warsaw' leaves her alone, which is highly unlikely. 
-
