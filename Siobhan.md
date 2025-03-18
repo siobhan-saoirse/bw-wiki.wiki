@@ -1,4 +1,4 @@
-Siobhan (formerly known as Seamus) is a female 19-year-old former BonziWORLD user notable for her BonziWORLD server. She was one of the last remaining users that used the original version of BonziWORLD. She eventually left the community entirely in 2024 due to targeted harassment.
+Siobhan (formerly known as Seamus) is a female 19-year-old former BonziWORLD user notable for her BonziWORLD server. She was one of the last remaining users that used the original version of BonziWORLD. She eventually left the community entirely in 2024 due to targeted harassment. She is now a huge Touhou Project fan and a fan of OS-Tans, and bought some plush toys resembling Touhou Project characters for the purpose of stress relief. 
 
 ## Info
 
