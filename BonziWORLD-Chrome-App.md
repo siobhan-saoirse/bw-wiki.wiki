@@ -7,4 +7,4 @@ Before the shutdown of bonziworld.com, heyjoeway created a chrome app for other 
 * PeedyWORLD: Bonzi transforms into Microsoft's desktop assistant character named Peedy. It featured colored variations of Peedy.
 * CharacWORLD: Unbojih's unique creativity leads to a BonziWORLD mod featuring his friends. It would be soon be inspired by Siobhan, for BonziWORLD Revived.
 * CookieVideoMaker's BonziWORLD (i don't know their new name, srry): Simple edits of the CSS files. That is all, I think?
-* BonziWORLD+: Siobhan's creation before BonziWORLD Revived. She added custom jokes and facts that were submitted by her fans, but also were created by herself. Only one video that has footage of this mod remains, which Siobhan demonstrates a 'fun-fact' that got interrupted by Boris's 'BAAAAAAAAAAAAAH!'
+* BonziWORLD+: Siobhan's creation before BonziWORLD Revived. She added custom jokes and facts that were submitted by her fans, but also were created by herself. Only one video that has footage of this mod remains, which Siobhan demonstrates a 'fun-fact' that got interrupted by Vyond Boris' 'BAAAAAAAAAAAAAH!'
