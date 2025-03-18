@@ -1,4 +1,4 @@
-Siobhan (formerly known as Seamus) is a female 19-year-old former BonziWORLD user notable for her BonziWORLD server. She is one of the very few mature users that left the community entirely in 2024 due to harassment from a large mob of fascists.
+Siobhan (formerly known as Seamus) is a female 19-year-old former BonziWORLD user notable for her BonziWORLD server. She was one of the last remaining users that used the original version of BonziWORLD. She eventually left the community entirely in 2024 due to targetted harassment.
 
 ## Info
 
