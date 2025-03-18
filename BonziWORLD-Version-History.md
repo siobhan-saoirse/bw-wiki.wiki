@@ -9,6 +9,7 @@ This page will document all known versions of heyjoeway's BonziWORLD that I curr
 ## 1.4.2
 
 The first version that went open source, and probably the most nostalgic. It was created before the server rewrite.
+This is the last version that the Chrome App used. Due to the then-upcoming deprecation of Chrome Apps, heyjoeway didn't want to update it.
 
 ## 1.4.3
 
