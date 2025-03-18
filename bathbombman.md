@@ -1,0 +1,3 @@
+_i need to sleep, so this will be the last page i'll work for today. my brain ain't workin right._
+
+bathbombman, also known as Sam Workman, Erik, and Hackerman, is a former BonziWORLD server owner. He hosted a now obscure version of BonziWORLD which implemented stickers, new colors, emoticons, humorous SFX, the ability to change the hue, and more. His server was forced to be shut down due to almost-infinite denial of service attacks by an European neo-fascist cybercriminal group named after the city capital of Poland.
