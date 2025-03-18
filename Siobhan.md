@@ -12,3 +12,7 @@ Siobhan was groomed by what would soon become Warsaw to nearly become one of the
 is a bad thing and that she shouldn't be this degenerate and rude to others.
 
 Since August 9th, 2024, Siobhan is married to an Estonian girl named kern3l, who is 18 years old.
+
+### Recent struggles
+
+Siobhan has mental issues since she was a young little girl. Originally caused by Elsagate (or rather, unwanted exposure to fetishistic content using Mario and Sonic characters on YouTube before Elsagate was even an actual issue) and her personal life, along with other miscellaneous issues, such as bullying, Siobhan is known to have a very controversial past due to mental problems she had since the early 2010s. She developed hypersexuality as a result of Elsagate media, and also had the habit of bullying others for no reason what-so-ever. Another case of her struggles is the fact she's still being harassed by an European neo-fascist cybercriminal group named after the city capital of Poland, as part of a long-term campaign of targetted harassment towards Siobhan and her friends, her wife, and her family, along with miscellaneous targets, such as Windows 93's Trollbox, Microsoft Agent Communities (e.g. The Microsoft Agent Frontier Empire), and a controversial and infamous internet celebrity from Portugal. 
