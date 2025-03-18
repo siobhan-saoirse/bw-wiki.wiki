@@ -31,3 +31,5 @@ There are simply too many colors in BWR and it's sequels. The ones that will be 
 * genie
 * robby
 * rover
+* pope
+* god
