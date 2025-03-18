@@ -1,4 +1,4 @@
-Siobhan (formerly known as Seamus) is a female 19-year-old former BonziWORLD user notable for her BonziWORLD server. She was one of the last remaining users that used the original version of BonziWORLD. She eventually left the community entirely in 2024 due to targetted harassment.
+Siobhan (formerly known as Seamus) is a female 19-year-old former BonziWORLD user notable for her BonziWORLD server. She was one of the last remaining users that used the original version of BonziWORLD. She eventually left the community entirely in 2024 due to targeted harassment.
 
 ## Info
 
@@ -19,4 +19,4 @@ Siobhan has plans to get hormone replacement therapy, gaining a small amount of 
 
 Siobhan has mental issues since she was a young little girl. Originally caused by Elsagate (or rather, unwanted exposure to fetishistic content using Mario and Sonic characters on YouTube before Elsagate was even an actual issue) and her personal life, along with other miscellaneous issues, such as bullying, Siobhan is known to have a very controversial past due to mental problems she had since the early 2010s. She developed hypersexuality as a result of Elsagate media, and also had the habit of bullying others for no reason what-so-ever. 
 
-Another case of her struggles is the fact she's still being harassed by an European neo-fascist cybercriminal group named after the city capital of Poland, as part of a long-term campaign of targetted harassment towards Siobhan and her friends, her wife, and her family, along with miscellaneous targets, such as Windows 93's Trollbox, Microsoft Agent Communities (e.g. The Microsoft Agent Frontier Empire), and a controversial and infamous internet celebrity from Portugal. 
+Another case of her struggles is the fact she's still being harassed by an European neo-fascist cybercriminal group named after the city capital of Poland, as part of a long-term campaign of targeted harassment towards Siobhan and her friends, her wife, and her family, along with miscellaneous targets, such as Windows 93's Trollbox, Microsoft Agent Communities (e.g. The Microsoft Agent Frontier Empire), and a controversial and infamous internet celebrity from Portugal. 
