@@ -1,5 +1,7 @@
 Since the hijack of the malicious version of BonziWORLD, The community is now dealing with a sharp decline in fascism. The server was hijacked by Gino and after a few days without any changes, it was declared officially shutdown by ItzChris. The community is now currently dealing with a large decline of fascism. 
 
+![](https://combineoverwiki.net/images/6/6c/Citadel_down.jpg) The Half-Life 2: Episode One Citadel perfectly describes the situation.
+
 ## Events
 
 - March 2024: BonziWORLD.org was hacked by Gino. After a few days without any changes, ItzChris declared their website to be shut down. The harmful wiki would also shut down as a result of the VPS not getting paid by it's owner. This would begin the fall and eventual collapse of Warsaw. 
