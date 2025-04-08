@@ -7,6 +7,6 @@ Bonzi.gay, the domain of Post-warsaw BW, was discovered by Donutscout. Upon bein
 # Part of a series of The Warsaw Uprising
 - [Decline of Fascism in the BW Community](https://github.com/siobhan-saoirse/bw-wiki/wiki/Decline-of-neo%E2%80%90fascism-in-the-BonziWORLD-Community)
 - [Desktop Assistant Chat](https://github.com/siobhan-saoirse/bw-wiki/wiki/Desktop-Assistant-Chat)
-- Bonzi.gay
+- [Bonzi.gay](https://github.com/siobhan-saoirse/bw-wiki/wiki/BonziWORLD-(Post%E2%80%90Warsaw))
 
 
