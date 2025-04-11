@@ -2,9 +2,17 @@ This page will document all known versions of heyjoeway's BonziWORLD that I curr
 
 # Version History
 
-## 1.0.0-1.4.1
+
+## 1.0.0-1.3.2
 
 * Not much is known about these versions. It is currently lost media and users may not find it due to the community's fascism take-over.
+
+## 1.4.0
+* Added V A P O R W A V E mode.
+* Added >greentexting.
+* Made links clickable.
+* Added intro/exit animations.
+* Removed ads. (For now...)
 
 ## 1.4.2
 
