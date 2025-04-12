@@ -1,4 +1,4 @@
-BonziWORLD, also known as it's domain name bonzi.gy, is a server that was created by Erik after the collapse of Warsaw. It features hats, quality of life enhancements, A chat log, polls, and more. 
+BonziWORLD, also known as it's domain name bonzi.gay, is a server that was created by Erik after the collapse of Warsaw. It features hats, quality of life enhancements, A chat log, polls, and more. 
 
 ## Discovery by Siobhan and DonutScout
 
