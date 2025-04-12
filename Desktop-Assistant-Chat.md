@@ -1,4 +1,4 @@
-Desktop Assistant Chat, formerly known as BonziCHAT and BonziWORLD: The Next Level, is an official spiritual sequel to BonziWORLD Revived created by Siobhan with assistance from nonogamer9. It aims to be minimal while adding quality of life features, such as never-before-seen frame by frame Animation SFX. It also implemented features from BonziWORLD Revived+, such as voice chat. It is available on the Chrome Web Store as a free extension.
+Desktop Assistant Chat, formerly known as BonziCHAT and BonziWORLD: The Next Level, is an official spiritual sequel to BonziWORLD Revived created by Siobhan with assistance from nonogamer9. It aims to be minimal while adding quality of life features, such as never-before-seen frame by frame Animation SFX. It also implemented features from BonziWORLD Revived+, such as voice chat. It is available on the Chrome Web Store as a free extension, and available at [bonzl.world](bonzl.world).
 
 
 # Part of a series of The Warsaw Uprising
