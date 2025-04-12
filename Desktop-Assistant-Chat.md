@@ -4,4 +4,4 @@ Desktop Assistant Chat, formerly known as BonziCHAT and BonziWORLD: The Next Lev
 # Part of a series of The Warsaw Uprising
 - [Decline of Fascism in the BW Community](https://github.com/siobhan-saoirse/bw-wiki/wiki/Decline-of-neo%E2%80%90fascism-in-the-BonziWORLD-Community)
 - [Desktop Assistant Chat](https://github.com/siobhan-saoirse/bw-wiki/wiki/Desktop-Assistant-Chat)
-- [Bonzi.gay](https://github.com/siobhan-saoirse/bw-wiki/wiki/BonziWORLD-(Post%E2%80%90Warsaw))
+- [Bonzi.gay](https://github.com/siobhan-saoirse/bw-wiki/wiki/BonziWORLD-(2025-Erik-Variant))
